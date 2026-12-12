@@ -3,3 +3,8 @@
 ./Enrichment/9606.protein.aliases.v12.0.txt.gz
 ./Enrichment/9606.protein.info.v12.0.txt.gz
 ./Reti/
+scRNA_seq/Dataset/
+bookkeeping/
+
+scRNA_seq/pre-processing/.venv/
+__pycache__/

@@ -1,0 +1,124 @@
+2026-12-12 17:01:32,672 INFO 📂 Storing models in ~/.celltypist/data/models
+2026-12-12 17:01:32,672 INFO 💾 Total models to download: 1
+2026-12-12 17:01:32,672 INFO ⏩ Skipping [1/1]: Immune_All_Low.pkl (file exists)
+2026-12-12 17:01:37,391 INFO 🔬 Input data has 1737 cells and 36601 genes
+2026-12-12 17:01:37,391 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:01:39,211 INFO 🧬 6147 features used for prediction
+2026-12-12 17:01:39,213 INFO ⚖️ Scaling input data
+2026-12-12 17:01:39,263 INFO 🖋️ Predicting labels
+2026-12-12 17:01:39,273 INFO ✅ Prediction done!
+2026-12-12 17:01:39,273 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:01:42,967 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 17:01:43,056 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:01:43,063 INFO ✅ Majority voting done!
+2026-12-12 17:01:43,064 INFO GSM5827377 JSB_CSF: 1917 -> 1737 cells (old QC kept 1875)
+2026-12-12 17:01:48,411 INFO 🔬 Input data has 4322 cells and 36601 genes
+2026-12-12 17:01:48,411 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:01:50,372 INFO 🧬 6147 features used for prediction
+2026-12-12 17:01:50,374 INFO ⚖️ Scaling input data
+2026-12-12 17:01:50,470 INFO 🖋️ Predicting labels
+2026-12-12 17:01:50,490 INFO ✅ Prediction done!
+2026-12-12 17:01:50,491 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:01:52,701 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 17:01:52,767 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:01:52,775 INFO ✅ Majority voting done!
+2026-12-12 17:01:52,776 INFO GSM5827378 JSB_PBMC: 9621 -> 4322 cells (old QC kept 9388)
+2026-12-12 17:01:55,635 INFO 🔬 Input data has 3720 cells and 36601 genes
+2026-12-12 17:01:55,635 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:01:57,487 INFO 🧬 6147 features used for prediction
+2026-12-12 17:01:57,489 INFO ⚖️ Scaling input data
+2026-12-12 17:01:57,566 INFO 🖋️ Predicting labels
+2026-12-12 17:01:57,583 INFO ✅ Prediction done!
+2026-12-12 17:01:57,584 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:01:59,455 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 17:01:59,498 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:01:59,504 INFO ✅ Majority voting done!
+2026-12-12 17:01:59,505 INFO GSM5827379 JYJ_CSF: 3827 -> 3720 cells (old QC kept 3812)
+2026-12-12 17:02:09,481 INFO 🔬 Input data has 9025 cells and 36601 genes
+2026-12-12 17:02:09,481 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:02:11,286 INFO 🧬 6147 features used for prediction
+2026-12-12 17:02:11,287 INFO ⚖️ Scaling input data
+2026-12-12 17:02:11,645 INFO 🖋️ Predicting labels
+2026-12-12 17:02:11,689 INFO ✅ Prediction done!
+2026-12-12 17:02:11,690 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:02:17,631 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 17:02:17,753 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:02:17,774 INFO ✅ Majority voting done!
+2026-12-12 17:02:17,778 INFO GSM5827380 JYJ_PBMC: 9748 -> 9025 cells (old QC kept 9720)
+2026-12-12 17:02:26,924 INFO 🔬 Input data has 10288 cells and 36601 genes
+2026-12-12 17:02:26,924 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:02:28,640 INFO 🧬 6147 features used for prediction
+2026-12-12 17:02:28,641 INFO ⚖️ Scaling input data
+2026-12-12 17:02:28,878 INFO 🖋️ Predicting labels
+2026-12-12 17:02:28,924 INFO ✅ Prediction done!
+2026-12-12 17:02:28,925 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:02:33,460 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 17:02:33,578 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:02:33,586 INFO ✅ Majority voting done!
+2026-12-12 17:02:33,589 INFO GSM5827383 KJS_CSF: 10394 -> 10288 cells (old QC kept 10387)
+2026-12-12 17:02:40,377 INFO 🔬 Input data has 6941 cells and 36601 genes
+2026-12-12 17:02:40,377 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:02:42,082 INFO 🧬 6147 features used for prediction
+2026-12-12 17:02:42,083 INFO ⚖️ Scaling input data
+2026-12-12 17:02:42,195 INFO 🖋️ Predicting labels
+2026-12-12 17:02:42,227 INFO ✅ Prediction done!
+2026-12-12 17:02:42,228 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:02:45,552 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 17:02:45,631 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:02:45,637 INFO ✅ Majority voting done!
+2026-12-12 17:02:45,638 INFO GSM5827384 KJS_PBMC: 9178 -> 6941 cells (old QC kept 8888)
+2026-12-12 17:02:45,870 INFO 🔬 Input data has 378 cells and 36601 genes
+2026-12-12 17:02:45,870 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:02:47,594 INFO 🧬 6147 features used for prediction
+2026-12-12 17:02:47,595 INFO ⚖️ Scaling input data
+2026-12-12 17:02:47,603 INFO 🖋️ Predicting labels
+2026-12-12 17:02:47,606 INFO ✅ Prediction done!
+2026-12-12 17:02:47,606 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:02:47,687 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 17:02:47,698 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:02:47,702 INFO ✅ Majority voting done!
+2026-12-12 17:02:47,707 INFO GSM5827387 KYO_CSF: 395 -> 378 cells (old QC kept 388)
+2026-12-12 17:02:54,363 INFO 🔬 Input data has 8110 cells and 36601 genes
+2026-12-12 17:02:54,363 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:02:56,079 INFO 🧬 6147 features used for prediction
+2026-12-12 17:02:56,080 INFO ⚖️ Scaling input data
+2026-12-12 17:02:56,244 INFO 🖋️ Predicting labels
+2026-12-12 17:02:56,281 INFO ✅ Prediction done!
+2026-12-12 17:02:56,281 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:03:01,004 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 17:03:01,097 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:03:01,104 INFO ✅ Majority voting done!
+2026-12-12 17:03:01,105 INFO GSM5827388 KYO_PBMC: 8963 -> 8110 cells (old QC kept 8942)
+2026-12-12 17:03:02,153 INFO 🔬 Input data has 2246 cells and 36601 genes
+2026-12-12 17:03:02,153 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:03:03,865 INFO 🧬 6147 features used for prediction
+2026-12-12 17:03:03,866 INFO ⚖️ Scaling input data
+2026-12-12 17:03:03,906 INFO 🖋️ Predicting labels
+2026-12-12 17:03:03,916 INFO ✅ Prediction done!
+2026-12-12 17:03:03,917 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:03:04,767 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 17:03:04,813 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:03:04,818 INFO ✅ Majority voting done!
+2026-12-12 17:03:04,822 INFO GSM5827395 YYW_CSF: 2887 -> 2246 cells (old QC kept 2867)
+2026-12-12 17:03:16,038 INFO 🔬 Input data has 11471 cells and 36601 genes
+2026-12-12 17:03:16,038 INFO 🔗 Matching reference genes in the model
+2026-12-12 17:03:17,758 INFO 🧬 6147 features used for prediction
+2026-12-12 17:03:17,759 INFO ⚖️ Scaling input data
+2026-12-12 17:03:18,041 INFO 🖋️ Predicting labels
+2026-12-12 17:03:18,094 INFO ✅ Prediction done!
+2026-12-12 17:03:18,095 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 17:03:24,218 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 17:03:24,354 INFO 🗳️ Majority voting the predictions
+2026-12-12 17:03:24,362 INFO ✅ Majority voting done!
+2026-12-12 17:03:24,365 INFO GSM5827396 YYW_PBMC: 13241 -> 11471 cells (old QC kept 13105)
+2026-12-12 17:03:24,892 INFO Dropping 8464 genes with zero counts
+... storing 'dataset' as categorical
+... storing 'gsm' as categorical
+... storing 'sample' as categorical
+... storing 'donor' as categorical
+... storing 'tissue' as categorical
+... storing 'diagnosis' as categorical
+... storing 'condition' as categorical
+... storing 'feature_types' as categorical
+2026-12-12 17:04:02,217 INFO GSE194078_CSF: 18369 cells, 5 donors
+2026-12-12 17:04:19,091 INFO GSE194078_PBMC: 39869 cells, 5 donors

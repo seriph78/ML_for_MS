@@ -1,0 +1,35 @@
+# R2 single-cell preprocessing (preprocess_r2.py). CPU only, macOS or Linux.
+# scanpy/anndata match scRNA_seq/environment.yml (ms-rebuttal) so h5ad files
+# are written and read with the same versions. Exact versions are in uv.lock.
+#
+#   uv sync                                         # create .venv from uv.lock
+#   uv run python preprocess_r2.py --dataset GSE138266
+[project]
+name = "ms-preproc"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "scanpy==1.12.6",    # 1.11.5 scrublet breaks on sparse arrays from current sklearn; h5ad format is set by anndata (pinned below)
+    "anndata==0.12.19",
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",      # scrublet + CellTypist
+    "pynndescent",       # scrublet neighbour search
+    "leidenalg",         # CellTypist majority voting
+    "igraph",
+    "h5py",
+    "celltypist==1.7.1",
+    "matplotlib",
+    "seaborn",
+    "ipykernel",
+    "scikit-image>=0.26.0",
+    "scvi-tools>=1.5.3",
+    "scgen",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+scgen = { git = "https://github.com/theislab/scgen", rev = "d79e1f04233c30f9a4eb5b8d57718127909807d7" }

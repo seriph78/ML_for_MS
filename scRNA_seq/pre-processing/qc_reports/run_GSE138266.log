@@ -1,0 +1,255 @@
+2026-12-12 16:52:17,883 INFO 📂 Storing models in ~/.celltypist/data/models
+2026-12-12 16:52:17,883 INFO 💾 Total models to download: 1
+2026-12-12 16:52:17,883 INFO ⏩ Skipping [1/1]: Immune_All_Low.pkl (file exists)
+2026-12-12 16:53:34,276 INFO 🔬 Input data has 4056 cells and 33694 genes
+2026-12-12 16:53:34,276 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:53:36,012 INFO 🧬 5656 features used for prediction
+2026-12-12 16:53:36,014 INFO ⚖️ Scaling input data
+2026-12-12 16:53:36,140 INFO 🖋️ Predicting labels
+2026-12-12 16:53:36,164 INFO ✅ Prediction done!
+2026-12-12 16:53:36,168 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:53:56,047 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:53:56,296 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:53:56,324 INFO ✅ Majority voting done!
+2026-12-12 16:53:56,325 INFO GSM4104122 MS19270_CSF: 4098 -> 4056 cells (old QC kept 4083)
+2026-12-12 16:53:57,080 INFO 🔬 Input data has 2418 cells and 33694 genes
+2026-12-12 16:53:57,080 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:53:58,804 INFO 🧬 5656 features used for prediction
+2026-12-12 16:53:58,805 INFO ⚖️ Scaling input data
+2026-12-12 16:53:58,878 INFO 🖋️ Predicting labels
+2026-12-12 16:53:58,893 INFO ✅ Prediction done!
+2026-12-12 16:53:58,894 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:00,433 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:00,464 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:00,471 INFO ✅ Majority voting done!
+2026-12-12 16:54:00,472 INFO GSM4104123 MS58637_CSF: 2426 -> 2418 cells (old QC kept 2425)
+2026-12-12 16:54:02,635 INFO 🔬 Input data has 3002 cells and 33694 genes
+2026-12-12 16:54:02,635 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:04,375 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:04,376 INFO ⚖️ Scaling input data
+2026-12-12 16:54:04,426 INFO 🖋️ Predicting labels
+2026-12-12 16:54:04,439 INFO ✅ Prediction done!
+2026-12-12 16:54:04,440 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:06,390 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:06,429 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:06,435 INFO ✅ Majority voting done!
+2026-12-12 16:54:06,436 INFO GSM4104124 MS71658_CSF: 3005 -> 3002 cells (old QC kept 3005)
+2026-12-12 16:54:06,924 INFO 🔬 Input data has 1390 cells and 33694 genes
+2026-12-12 16:54:06,924 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:08,635 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:08,637 INFO ⚖️ Scaling input data
+2026-12-12 16:54:08,654 INFO 🖋️ Predicting labels
+2026-12-12 16:54:08,661 INFO ✅ Prediction done!
+2026-12-12 16:54:08,661 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:09,186 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:09,207 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:09,212 INFO ✅ Majority voting done!
+2026-12-12 16:54:09,213 INFO GSM4104125 MS49131_CSF: 1417 -> 1390 cells (old QC kept 1405)
+2026-12-12 16:54:14,196 INFO 🔬 Input data has 7346 cells and 33694 genes
+2026-12-12 16:54:14,196 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:15,922 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:15,924 INFO ⚖️ Scaling input data
+2026-12-12 16:54:16,124 INFO 🖋️ Predicting labels
+2026-12-12 16:54:16,165 INFO ✅ Prediction done!
+2026-12-12 16:54:16,166 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:21,184 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 16:54:21,290 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:21,304 INFO ✅ Majority voting done!
+2026-12-12 16:54:21,305 INFO GSM4104126 MS60249_CSF: 7500 -> 7346 cells (old QC kept 7393)
+2026-12-12 16:54:21,673 INFO 🔬 Input data has 820 cells and 33694 genes
+2026-12-12 16:54:21,673 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:23,441 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:23,444 INFO ⚖️ Scaling input data
+2026-12-12 16:54:23,457 INFO 🖋️ Predicting labels
+2026-12-12 16:54:23,462 INFO ✅ Prediction done!
+2026-12-12 16:54:23,462 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:23,615 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:23,626 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:23,632 INFO ✅ Majority voting done!
+2026-12-12 16:54:23,633 INFO GSM4104127 MS74594_CSF: 920 -> 820 cells (old QC kept 880)
+2026-12-12 16:54:25,582 INFO 🔬 Input data has 1508 cells and 33694 genes
+2026-12-12 16:54:25,582 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:27,314 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:27,315 INFO ⚖️ Scaling input data
+2026-12-12 16:54:27,334 INFO 🖋️ Predicting labels
+2026-12-12 16:54:27,341 INFO ✅ Prediction done!
+2026-12-12 16:54:27,341 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:27,925 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:27,944 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:27,950 INFO ✅ Majority voting done!
+2026-12-12 16:54:27,951 INFO GSM4104128 PST83775_CSF: 737280 -> 1508 cells (old QC kept 1517)
+2026-12-12 16:54:30,562 INFO 🔬 Input data has 3474 cells and 33694 genes
+2026-12-12 16:54:30,562 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:32,266 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:32,268 INFO ⚖️ Scaling input data
+2026-12-12 16:54:32,329 INFO 🖋️ Predicting labels
+2026-12-12 16:54:32,347 INFO ✅ Prediction done!
+2026-12-12 16:54:32,347 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:34,584 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:34,627 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:34,634 INFO ✅ Majority voting done!
+2026-12-12 16:54:34,635 INFO GSM4104129 PTC32190_CSF: 3498 -> 3474 cells (old QC kept 3493)
+2026-12-12 16:54:34,929 INFO 🔬 Input data has 704 cells and 33694 genes
+2026-12-12 16:54:34,929 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:36,662 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:36,663 INFO ⚖️ Scaling input data
+2026-12-12 16:54:36,672 INFO 🖋️ Predicting labels
+2026-12-12 16:54:36,676 INFO ✅ Prediction done!
+2026-12-12 16:54:36,676 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:36,784 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:36,796 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:36,801 INFO ✅ Majority voting done!
+2026-12-12 16:54:36,802 INFO GSM4104130 PST95809_CSF: 730 -> 704 cells (old QC kept 717)
+2026-12-12 16:54:37,278 INFO 🔬 Input data has 1078 cells and 33694 genes
+2026-12-12 16:54:37,278 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:38,997 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:38,999 INFO ⚖️ Scaling input data
+2026-12-12 16:54:39,012 INFO 🖋️ Predicting labels
+2026-12-12 16:54:39,017 INFO ✅ Prediction done!
+2026-12-12 16:54:39,017 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:39,329 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:39,343 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:39,349 INFO ✅ Majority voting done!
+2026-12-12 16:54:39,349 INFO GSM4104131 PTC41540_CSF: 1106 -> 1078 cells (old QC kept 1083)
+2026-12-12 16:54:45,657 INFO 🔬 Input data has 8113 cells and 33694 genes
+2026-12-12 16:54:45,657 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:47,393 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:47,395 INFO ⚖️ Scaling input data
+2026-12-12 16:54:47,603 INFO 🖋️ Predicting labels
+2026-12-12 16:54:47,637 INFO ✅ Prediction done!
+2026-12-12 16:54:47,638 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:52,972 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 16:54:53,091 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:53,103 INFO ✅ Majority voting done!
+2026-12-12 16:54:53,104 INFO GSM4104132 PTC45044_CSF: 8129 -> 8113 cells (old QC kept 8123)
+2026-12-12 16:54:53,508 INFO 🔬 Input data has 1065 cells and 33694 genes
+2026-12-12 16:54:53,508 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:54:55,236 INFO 🧬 5656 features used for prediction
+2026-12-12 16:54:55,240 INFO ⚖️ Scaling input data
+2026-12-12 16:54:55,255 INFO 🖋️ Predicting labels
+2026-12-12 16:54:55,260 INFO ✅ Prediction done!
+2026-12-12 16:54:55,260 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:54:55,558 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:54:55,574 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:54:55,585 INFO ✅ Majority voting done!
+2026-12-12 16:54:55,592 INFO GSM4104133 PTC85037_CSF: 1099 -> 1065 cells (old QC kept 1072)
+2026-12-12 16:54:59,706 INFO 🔬 Input data has 5959 cells and 33694 genes
+2026-12-12 16:54:59,706 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:01,375 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:01,377 INFO ⚖️ Scaling input data
+2026-12-12 16:55:01,473 INFO 🖋️ Predicting labels
+2026-12-12 16:55:01,497 INFO ✅ Prediction done!
+2026-12-12 16:55:01,498 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:05,309 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 16:55:05,393 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:05,400 INFO ✅ Majority voting done!
+2026-12-12 16:55:05,401 INFO GSM4104134 MS19270_PBMC: 6123 -> 5959 cells (old QC kept 6104)
+2026-12-12 16:55:07,569 INFO 🔬 Input data has 2814 cells and 33694 genes
+2026-12-12 16:55:07,569 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:09,325 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:09,327 INFO ⚖️ Scaling input data
+2026-12-12 16:55:09,370 INFO 🖋️ Predicting labels
+2026-12-12 16:55:09,382 INFO ✅ Prediction done!
+2026-12-12 16:55:09,383 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:10,897 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:10,931 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:10,936 INFO ✅ Majority voting done!
+2026-12-12 16:55:10,937 INFO GSM4104135 MS71658_PBMC: 3443 -> 2814 cells (old QC kept 3424)
+2026-12-12 16:55:14,164 INFO 🔬 Input data has 4950 cells and 33694 genes
+2026-12-12 16:55:14,164 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:15,874 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:15,875 INFO ⚖️ Scaling input data
+2026-12-12 16:55:15,965 INFO 🖋️ Predicting labels
+2026-12-12 16:55:15,986 INFO ✅ Prediction done!
+2026-12-12 16:55:15,987 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:19,145 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:19,208 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:19,215 INFO ✅ Majority voting done!
+2026-12-12 16:55:19,216 INFO GSM4104136 MS49131_PBMC: 5164 -> 4950 cells (old QC kept 5159)
+2026-12-12 16:55:21,443 INFO 🔬 Input data has 3129 cells and 33694 genes
+2026-12-12 16:55:21,443 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:23,170 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:23,171 INFO ⚖️ Scaling input data
+2026-12-12 16:55:23,229 INFO 🖋️ Predicting labels
+2026-12-12 16:55:23,242 INFO ✅ Prediction done!
+2026-12-12 16:55:23,243 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:25,144 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:25,183 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:25,189 INFO ✅ Majority voting done!
+2026-12-12 16:55:25,190 INFO GSM4104137 MS60249_PBMC: 3282 -> 3129 cells (old QC kept 3244)
+2026-12-12 16:55:30,611 INFO 🔬 Input data has 7119 cells and 33694 genes
+2026-12-12 16:55:30,611 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:32,346 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:32,348 INFO ⚖️ Scaling input data
+2026-12-12 16:55:32,514 INFO 🖋️ Predicting labels
+2026-12-12 16:55:32,543 INFO ✅ Prediction done!
+2026-12-12 16:55:32,544 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:37,257 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 16:55:37,360 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:37,367 INFO ✅ Majority voting done!
+2026-12-12 16:55:37,368 INFO GSM4104138 MS74594_PBMC: 7819 -> 7119 cells (old QC kept 7804)
+2026-12-12 16:55:39,559 INFO 🔬 Input data has 3418 cells and 33694 genes
+2026-12-12 16:55:39,560 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:41,269 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:41,273 INFO ⚖️ Scaling input data
+2026-12-12 16:55:41,320 INFO 🖋️ Predicting labels
+2026-12-12 16:55:41,334 INFO ✅ Prediction done!
+2026-12-12 16:55:41,335 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:43,508 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:43,560 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:43,566 INFO ✅ Majority voting done!
+2026-12-12 16:55:43,567 INFO GSM4104139 PST83775_PBMC: 3722 -> 3418 cells (old QC kept 3461)
+2026-12-12 16:55:46,070 INFO 🔬 Input data has 3846 cells and 33694 genes
+2026-12-12 16:55:46,070 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:47,786 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:47,788 INFO ⚖️ Scaling input data
+2026-12-12 16:55:47,832 INFO 🖋️ Predicting labels
+2026-12-12 16:55:47,859 INFO ✅ Prediction done!
+2026-12-12 16:55:47,860 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:50,387 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:50,434 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:50,440 INFO ✅ Majority voting done!
+2026-12-12 16:55:50,441 INFO GSM4104140 PTC32190_PBMC: 3972 -> 3846 cells (old QC kept 3930)
+2026-12-12 16:55:50,940 INFO 🔬 Input data has 1808 cells and 33694 genes
+2026-12-12 16:55:50,940 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:52,661 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:52,662 INFO ⚖️ Scaling input data
+2026-12-12 16:55:52,681 INFO 🖋️ Predicting labels
+2026-12-12 16:55:52,698 INFO ✅ Prediction done!
+2026-12-12 16:55:52,699 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:55:53,340 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:55:53,374 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:55:53,379 INFO ✅ Majority voting done!
+2026-12-12 16:55:53,382 INFO GSM4104141 PST95809_PBMC: 2170 -> 1808 cells (old QC kept 1971)
+2026-12-12 16:55:56,726 INFO 🔬 Input data has 5027 cells and 33694 genes
+2026-12-12 16:55:56,726 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:55:58,462 INFO 🧬 5656 features used for prediction
+2026-12-12 16:55:58,464 INFO ⚖️ Scaling input data
+2026-12-12 16:55:58,546 INFO 🖋️ Predicting labels
+2026-12-12 16:55:58,571 INFO ✅ Prediction done!
+2026-12-12 16:55:58,572 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:56:01,483 INFO ⛓️ Over-clustering input data with resolution set to 10
+2026-12-12 16:56:01,557 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:56:01,564 INFO ✅ Majority voting done!
+2026-12-12 16:56:01,565 INFO GSM4104142 PTC41540_PBMC: 5741 -> 5027 cells (old QC kept 5612)
+2026-12-12 16:56:02,042 INFO 🔬 Input data has 1459 cells and 33694 genes
+2026-12-12 16:56:02,042 INFO 🔗 Matching reference genes in the model
+2026-12-12 16:56:03,761 INFO 🧬 5656 features used for prediction
+2026-12-12 16:56:03,763 INFO ⚖️ Scaling input data
+2026-12-12 16:56:03,780 INFO 🖋️ Predicting labels
+2026-12-12 16:56:03,786 INFO ✅ Prediction done!
+2026-12-12 16:56:03,787 INFO 👀 Can not detect a neighborhood graph, will construct one before the over-clustering
+2026-12-12 16:56:04,276 INFO ⛓️ Over-clustering input data with resolution set to 5
+2026-12-12 16:56:04,298 INFO 🗳️ Majority voting the predictions
+2026-12-12 16:56:04,308 INFO ✅ Majority voting done!
+2026-12-12 16:56:04,310 INFO GSM4104143 PTC85037_PBMC: 1533 -> 1459 cells (old QC kept 1521)
+2026-12-12 16:56:04,649 INFO Dropping 7654 genes with zero counts
+... storing 'dataset' as categorical
+... storing 'gsm' as categorical
+... storing 'sample' as categorical
+... storing 'donor' as categorical
+... storing 'tissue' as categorical
+... storing 'diagnosis' as categorical
+... storing 'condition' as categorical
+2026-12-12 16:56:33,673 INFO GSE138266_CSF: 34974 cells, 12 donors
+2026-12-12 16:56:43,742 INFO GSE138266_PBMC: 39529 cells, 10 donors
